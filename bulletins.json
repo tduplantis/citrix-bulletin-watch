@@ -1,12 +1,41 @@
 {
   "schema": 1,
-  "lastRun": "2026-11-29T18:41:02Z",
-  "lastOk": "2026-11-29T18:41:02Z",
+  "lastRun": "2026-11-30T12:41:02Z",
+  "lastOk": "2026-11-30T12:41:02Z",
   "ok": true,
   "error": "",
   "source": "https://support.citrix.com/support-home/topic-article-list?trendingCategory=20&trendingTopicName=Security%20Bulletin",
-  "count": 54,
+  "count": 55,
   "bulletins": [
+    {
+      "ctx": "CTX697381",
+      "title": "XenServer Security Update for CVE-2026-119781, CVE-2026-119782 and CVE-2026-137709",
+      "url": "https://support.citrix.com/external/article/CTX697381",
+      "cves": [
+        "CVE-2026-119781",
+        "CVE-2026-119782",
+        "CVE-2026-137709"
+      ],
+      "products": [
+        "XenServer"
+      ],
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "firstSeen": "2026-11-30T12:41:02Z",
+      "details": {
+        "severity": "High",
+        "cvss": {},
+        "affected": [
+          "These issues affect both XenServer 8.4 and XenServer 9 with the exception of CVE-2026-137709 which only affects XenServer 9.",
+          "feedback Feedback"
+        ],
+        "fixed": [
+          "We have pushed updates to both the Early Access and Normal update channels of each of XenServer 8.4 and XenServer 9. We recommend that customers update to the latest version from their chosen channel following the instructions at https://docs.xenserver.com/us/en/xenserver/8/update.html or https://docs.xenserver.com/us/en/xenserver/9/update.html"
+        ],
+        "preconditions": {},
+        "exploited": null
+      }
+    },
     {
       "ctx": "CTX697354",
       "title": "XenServer Security Update for Multiple Issues",
