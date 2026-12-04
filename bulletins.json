@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "lastRun": "2026-12-03T12:41:02Z",
-  "lastOk": "2026-12-03T12:41:02Z",
+  "lastRun": "2026-12-04T03:41:02Z",
+  "lastOk": "2026-12-04T03:41:02Z",
   "ok": true,
   "error": "",
   "source": "https://support.citrix.com/support-home/topic-article-list?trendingCategory=20&trendingTopicName=Security%20Bulletin",
-  "count": 55,
+  "count": 54,
   "bulletins": [
     {
       "ctx": "CTX697381",
@@ -65,31 +65,6 @@
         "fixed": [
           "We have pushed updates to both the Early Access and Normal update channels of each of XenServer 8.4 and XenServer 9. We recommend that customers update to the latest version from their chosen channel following the instructions at https://docs.xenserver.com/us/en/xenserver/8/update.html or https://docs.xenserver.com/us/en/xenserver/9/update.html"
         ],
-        "preconditions": {},
-        "exploited": null
-      }
-    },
-    {
-      "ctx": "CTX697367",
-      "title": "Citrix Security Advisory for CVE-2026-114938 - Oracle OpenJDK (Java4Shell)",
-      "url": "https://support.citrix.com/external/article/CTX697367",
-      "cves": [
-        "CVE-2026-114938"
-      ],
-      "products": [
-        "Citrix Analytics",
-        "Citrix Endpoint Management",
-        "App Layering",
-        "Citrix UniconOS"
-      ],
-      "published": "2026-11-18",
-      "updated": "2026-11-19",
-      "firstSeen": "2026-11-18T23:41:02Z",
-      "details": {
-        "severity": null,
-        "cvss": {},
-        "affected": [],
-        "fixed": [],
         "preconditions": {},
         "exploited": null
       }
