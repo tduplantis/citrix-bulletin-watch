@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "lastRun": "2026-12-10T12:41:01Z",
-  "lastOk": "2026-12-10T12:41:01Z",
+  "lastRun": "2026-12-10T13:41:01Z",
+  "lastOk": "2026-12-10T13:41:01Z",
   "ok": true,
   "error": "",
   "source": "https://support.citrix.com/support-home/topic-article-list?trendingCategory=20&trendingTopicName=Security%20Bulletin",
-  "count": 57,
+  "count": 58,
   "bulletins": [
     {
       "ctx": "CTX697419",
@@ -61,6 +61,39 @@
         ],
         "preconditions": {
           "CVE-2026-146640": "Standard user access on local system"
+        },
+        "exploited": null
+      }
+    },
+    {
+      "ctx": "CTX697402",
+      "title": "CTX697402 - NetScaler Console Security Bulletin for CVE-2026-141122 and CVE-2026-141123",
+      "url": "https://support.citrix.com/external/article/CTX697402",
+      "cves": [
+        "CVE-2026-141122",
+        "CVE-2026-141123"
+      ],
+      "products": [
+        "NetScaler Console"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "firstSeen": "2026-12-10T13:41:01Z",
+      "details": {
+        "severity": "Critical",
+        "cvss": {
+          "CVE-2026-141122": 9.4,
+          "CVE-2026-141123": 9.4
+        },
+        "affected": [
+          "NetScaler Console 14.1 BEFORE 14.1-74.36"
+        ],
+        "fixed": [
+          "NetScaler Console 14.1-74.36 and later releases"
+        ],
+        "preconditions": {
+          "CVE-2026-141122": "Access to NetScaler Console IP",
+          "CVE-2026-141123": "Access to NetScaler Console IP"
         },
         "exploited": null
       }
