@@ -1,12 +1,144 @@
 {
   "schema": 1,
-  "lastRun": "2026-12-10T06:41:01Z",
-  "lastOk": "2026-12-10T06:41:01Z",
+  "lastRun": "2026-12-10T12:41:01Z",
+  "lastOk": "2026-12-10T12:41:01Z",
   "ok": true,
   "error": "",
   "source": "https://support.citrix.com/support-home/topic-article-list?trendingCategory=20&trendingTopicName=Security%20Bulletin",
-  "count": 54,
+  "count": 57,
   "bulletins": [
+    {
+      "ctx": "CTX697419",
+      "title": "CTX697419 - Citrix SecurAccess Client for Linux and Citrix EPA Clients for Linux Security Bulletin for CVE-2026-146641",
+      "url": "https://support.citrix.com/external/article/CTX697419",
+      "cves": [
+        "CVE-2026-146641"
+      ],
+      "products": [],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "firstSeen": "2026-12-10T12:41:01Z",
+      "details": {
+        "severity": "High",
+        "cvss": {
+          "CVE-2026-146641": 8.5
+        },
+        "affected": [
+          "Citrix SecurAccess Client for Linux versions BEFORE 26.12.1",
+          "Citrix EPA Clients for Linux BEFORE 26.12.2"
+        ],
+        "fixed": [
+          "Citrix SecurAccess Client for Linux 26.12.1 and later releases",
+          "Citrix EPA Clients for Linux 26.12.2 and later releases"
+        ],
+        "preconditions": {
+          "CVE-2026-146641": "Standard user access on local system"
+        },
+        "exploited": null
+      }
+    },
+    {
+      "ctx": "CTX697414",
+      "title": "CTX697414 - Citrix SecurAccess Client for Windows Security Bulletin for CVE-2026-146640",
+      "url": "https://support.citrix.com/external/article/CTX697414",
+      "cves": [
+        "CVE-2026-146640"
+      ],
+      "products": [],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "firstSeen": "2026-12-10T12:41:01Z",
+      "details": {
+        "severity": "High",
+        "cvss": {
+          "CVE-2026-146640": 8.5
+        },
+        "affected": [
+          "Citrix SecurAccess Client for Windows versions BEFORE 26.12.1.5"
+        ],
+        "fixed": [
+          "Citrix SecurAccess Client for Windows 26.12.1.5 and later releases"
+        ],
+        "preconditions": {
+          "CVE-2026-146640": "Standard user access on local system"
+        },
+        "exploited": null
+      }
+    },
+    {
+      "ctx": "CTX697390",
+      "title": "CTX697390 - Citrix NetScaler ADC, Citrix NetScaler Gateway and Citrix NetScaler SVM Security Bulletin",
+      "url": "https://support.citrix.com/external/article/CTX697390",
+      "cves": [
+        "CVE-2026-141110",
+        "CVE-2026-141111",
+        "CVE-2026-141112",
+        "CVE-2026-141113",
+        "CVE-2026-141114",
+        "CVE-2026-141115",
+        "CVE-2026-141116",
+        "CVE-2026-141117",
+        "CVE-2026-141118",
+        "CVE-2026-141119",
+        "CVE-2026-141120",
+        "CVE-2026-141121"
+      ],
+      "products": [
+        "NetScaler ADC",
+        "NetScaler Gateway"
+      ],
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "firstSeen": "2026-12-10T12:41:01Z",
+      "details": {
+        "severity": "Critical",
+        "cvss": {
+          "CVE-2026-141110": 9.4,
+          "CVE-2026-141111": 9.3,
+          "CVE-2026-141112": 9.3,
+          "CVE-2026-141113": 9.3,
+          "CVE-2026-141114": 7.7,
+          "CVE-2026-141115": 8.7,
+          "CVE-2026-141116": 8.7,
+          "CVE-2026-141117": 8.7,
+          "CVE-2026-141118": 8.7,
+          "CVE-2026-141119": 8.3,
+          "CVE-2026-141120": 8.8,
+          "CVE-2026-141121": 8.7
+        },
+        "affected": [
+          "Citrix NetScaler ADC and Citrix NetScaler Gateway 14.1 BEFORE 14.1-73.64",
+          "Citrix NetScaler ADC and Citrix NetScaler Gateway 13.1 BEFORE 13.1-64.43",
+          "Citrix NetScaler ADC FIPS BEFORE 14.1-73.64 FIPS",
+          "Citrix NetScaler ADC FIPS and NDcPP BEFORE 13.1-37.296",
+          "Citrix NetScaler SVM 14.1 BEFORE 14.1-73.64",
+          "Citrix NetScaler SVM 13.1 BEFORE 13.1-64.43"
+        ],
+        "fixed": [
+          "Citrix NetScaler ADC and Citrix NetScaler Gateway 14.1-73.64 and later releases of 14.1",
+          "Citrix NetScaler ADC and Citrix NetScaler Gateway 13.1-64.43 and later releases of 13.1",
+          "Citrix NetScaler ADC 14.1-FIPS 14.1-73.64 FIPS and later releases of 14.1-FIPS",
+          "Citrix NetScaler ADC 13.1-FIPS and 13.1-NDcPP 13.1-37.296 and later releases of 13.1-FIPS and 13.1-NDcPP",
+          "Citrix NetScaler SVM 14.1-73.64 and later releases of 14.1",
+          "Citrix NetScaler SVM 13.1-64.43 and later releases of 13.1"
+        ],
+        "preconditions": {
+          "CVE-2026-141110": "Access to Citrix NetScaler SVM Management IP",
+          "CVE-2026-141111": "NetScaler is configured as a Gateway (SSL VPN, ICA Proxy, CVPN, RDP Proxy) or an AAA virtual server",
+          "CVE-2026-141112": "NetScaler is configured with lb or cs vserver or deployed as an authoritative dns server by having ADNS type services, or as a large scale natting deployment with sip or rtsp alg enabled",
+          "CVE-2026-141113": "A specific feature must be configured: Large Scale NAT (LSN), stateful NAT64, an IP-in-IP/GRE/VXLAN/Geneve tunnel, the DHCP client (OFF by default), LLDP, SASP / LB Workload Manager, HA, or a cluster netprofile with IPv6 source IP",
+          "CVE-2026-141114": "Dynamic routing enabled with a configured neighbor: OSPFv3 on an interface/area, IS-IS with clear-text auth, or RIP with MD5 auth",
+          "CVE-2026-141115": "NetScaler configured with vserver/service of type SSL/DTLS",
+          "CVE-2026-141116": "NetScaler is deployed for Global Server Loadbalancing and has a GSLB site configured",
+          "CVE-2026-141117": "Any HTTP/SSL/TCP/HTTP_QUIC LB/CS/VPN vserver",
+          "CVE-2026-141118": "Any advanced policy using an expression, or a WASM module, bound globally or to a virtual server carrying the traffic",
+          "CVE-2026-141119": "An AppFW or API-Security profile with one or more affected protections (XML protection, multipart form-data, content-type inference, request-body signature, Sessionless URL Closure, or a gRPC/OpenAPI spec) bound and applied to a virtual server",
+          "CVE-2026-141120": "All NetScaler ADC and NetScaler Gateway deployments process the affected IPv6 / ICMP / L3 datapaths by default; no additional feature is required. Impacts both Management Traffic Path and Data Traffic Path",
+          "CVE-2026-141121": "Access to the NetScaler management interface (NSIP/CLIP/SNIP with management access)"
+        },
+        "exploited": null
+      }
+    },
     {
       "ctx": "CTX697381",
       "title": "XenServer Security Update for CVE-2026-119781, CVE-2026-119782 and CVE-2026-137709",
