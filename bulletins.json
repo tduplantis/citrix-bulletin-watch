@@ -1,12 +1,53 @@
 {
   "schema": 1,
-  "lastRun": "2026-12-16T09:41:01Z",
-  "lastOk": "2026-12-16T09:41:01Z",
+  "lastRun": "2026-12-16T14:41:01Z",
+  "lastOk": "2026-12-16T14:41:01Z",
   "ok": true,
   "error": "",
   "source": "https://support.citrix.com/support-home/topic-article-list?trendingCategory=20&trendingTopicName=Security%20Bulletin",
-  "count": 59,
+  "count": 60,
   "bulletins": [
+    {
+      "ctx": "CTX697400",
+      "title": "XenServer Security Update for Multiple Issues",
+      "url": "https://support.citrix.com/external/article/CTX697400",
+      "cves": [
+        "CVE-2026-119786",
+        "CVE-2026-119787",
+        "CVE-2026-119788",
+        "CVE-2026-142560",
+        "CVE-2026-142563",
+        "CVE-2026-142564",
+        "CVE-2026-142565",
+        "CVE-2026-142566",
+        "CVE-2026-142567",
+        "CVE-2026-142569",
+        "CVE-2026-145923",
+        "CVE-2026-145925",
+        "CVE-2026-145926",
+        "CVE-2026-145927",
+        "CVE-2026-120378"
+      ],
+      "products": [
+        "XenServer"
+      ],
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "firstSeen": "2026-12-16T14:41:01Z",
+      "details": {
+        "severity": "High",
+        "cvss": {},
+        "affected": [
+          "These issues affect both XenServer 8.4 and XenServer 9 except for CVE-2026-142569 which only affects XenServer 9.",
+          "feedback Feedback"
+        ],
+        "fixed": [
+          "We have pushed updates to both the Early Access and Normal update channels of each of XenServer 8.4 and XenServer 9. We recommend that customers update to the latest version from their chosen channel following the instructions at https://docs.xenserver.com/us/en/xenserver/8/update.html or https://docs.xenserver.com/us/en/xenserver/9/update.html"
+        ],
+        "preconditions": {},
+        "exploited": null
+      }
+    },
     {
       "ctx": "CTX697427",
       "title": "Citrix Security Advisory for CVE-2026-142748 - NemesIIS",
