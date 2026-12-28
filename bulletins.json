@@ -1,12 +1,37 @@
 {
   "schema": 1,
-  "lastRun": "2026-12-27T17:41:01Z",
-  "lastOk": "2026-12-27T17:41:01Z",
+  "lastRun": "2026-12-28T17:41:01Z",
+  "lastOk": "2026-12-28T17:41:01Z",
   "ok": true,
   "error": "",
   "source": "https://support.citrix.com/support-home/topic-article-list?trendingCategory=20&trendingTopicName=Security%20Bulletin",
-  "count": 60,
+  "count": 61,
   "bulletins": [
+    {
+      "ctx": "CTX697472",
+      "title": "Citrix Security Advisory for Impact of CVE-2026-90436 on Citrix Endpoint Management - XenMobile Server",
+      "url": "https://support.citrix.com/external/article/CTX697472",
+      "cves": [
+        "CVE-2026-90436"
+      ],
+      "products": [
+        "Citrix Endpoint Management"
+      ],
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "firstSeen": "2026-12-28T17:41:01Z",
+      "details": {
+        "severity": "Critical",
+        "cvss": {},
+        "affected": [],
+        "fixed": [
+          "Citrix Endpoint Management - XenMobile Server 10.15 Rolling Patch 15 Hotfix and later releases of 10.15",
+          "Citrix Endpoint Management - XenMobile Server 10.16 Rolling Patch 10 Hotfix and later releases of 10.16"
+        ],
+        "preconditions": {},
+        "exploited": "Exploits of CVE-2026-90436 on unmitigated Citrix Endpoint Management - XenMobile Server instances have been observed."
+      }
+    },
     {
       "ctx": "CTX697400",
       "title": "XenServer Security Update for Multiple Issues",
